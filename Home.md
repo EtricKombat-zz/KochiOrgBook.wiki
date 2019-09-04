@@ -1,4 +1,9 @@
-# Hyperledger Indy Meet up – Aug 31st (Minutes of Meeting)
+# Hyperledger Kochi/ Kochi Blockchain Meetup  
+
+**Venue :** Wipro Technologies
+
+**Date/Time :** August 31st (3.00pm)
+
 
 ## Participants:
 * Rohit M Sasi
@@ -67,13 +72,10 @@
         * Wallet App (Native App) Development
 
 2. 	Blue Team –
-
        * Von network 
        * Code versioning
        * Overall Integration
-
 3.	Yellow Team –
-
 	* Community Development & Support
         * Business Modeling
 
