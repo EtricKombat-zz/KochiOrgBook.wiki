@@ -36,17 +36,20 @@
 
 **3. Scope of KochiOrgBook –**
 
-           >Design and deliver a Proof of Concept reference for KochiOrgBook
-           >Promote the capability of Hyperledger projects for decentralized identity management
-           >Build an open source community in Hyperledger Indy and Decentralized Identity at Kochi and contribute an open source project to the Hyperledger foundation
+*            Design and deliver a Proof of Concept reference for KochiOrgBook
 
-o	KochiOrgBook Applications consists of –
-	Citizens Wallet (Mobile App)
-	KOB Wallet (Association Wallet)
-	Association Registry
-	Verifiable Organization Network (VON)
-	KOB tools & Utilities
-o	Technology Stack for KochiOrgBook includes -
+*            Promote the capability of Hyperledger projects for decentralized identity management
+
+*            Build an open source community in Hyperledger Indy and Decentralized Identity at Kochi and contribute an open source project to the Hyperledger foundation
+
+4. 	KochiOrgBook Applications consists of –
+ *      Citizens Wallet (Mobile App)
+ * 	KOB Wallet (Association Wallet)
+ * 	Association Registry
+ * 	Verifiable Organization Network (VON)
+ * 	KOB tools & Utilities
+
+5.	Technology Stack for KochiOrgBook includes -
 	KOB Is Open Source and built on top of TheOrgBook & VON Network
 	Blockchain, Decentralized identity
 	Angular / Node JS 
@@ -66,7 +69,7 @@ o	Team Structure of KochiOrgBook
 	Yellow Team –
 •	Community Development & Support
 •	Business Modeling
-o	High level Project Plan
+6.	High level Project Plan
 •	Q&A Session – Vinod & Sumod
 ## Action Items:
  * Confirmation from participants on their alignment to various opportunities identified in this project – align the participants as Green Team (Dev), Blue Team (DevOps & Environment Set up), Yellow Team (Business & Community Development)
