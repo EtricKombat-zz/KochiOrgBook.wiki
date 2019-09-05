@@ -32,18 +32,18 @@
 * Introduction to KochiOrgBook community project initiative – Vinod
 1. **Objective of KochiOrgBook -** is a technology demonstration project to showcase the benefits of an open, unified trusted network of various public organization and association for the benefit of people and services across Kochi
 2. **Key Stakeholders and their potential benefits using KochiOrgBook** – 
+* Citizens
+* Public Organization / Professional Associations
+* Government / Regulatory Bodies 
+* Digital Service Providers (incentive-based model designed for the Digital Service Providers for sustaining the network)
 
-           >Citizens
-           >Public Organization / Professional Associations
-           >Government / Regulatory Bodies 
-           >Digital Service Providers (incentive-based model designed for the Digital Service Providers for sustaining the network)
+
 
 
 **3. Scope of KochiOrgBook –**
-
-*            Design and deliver a Proof of Concept reference for KochiOrgBook
-*            Promote the capability of Hyperledger projects for decentralized identity management
-*            Build an open source community in Hyperledger Indy and Decentralized Identity at Kochi and contribute an open source project to the Hyperledger foundation
+* Design and deliver a Proof of Concept reference for KochiOrgBook
+* Promote the capability of Hyperledger projects for decentralized identity management
+* Build an open source community in Hyperledger Indy and Decentralized Identity at Kochi and contribute an open source project to the Hyperledger foundation      
 
 
 ****4. 	KochiOrgBook Applications consists of –****
@@ -76,8 +76,9 @@
        * Code versioning
        * Overall Integration
 3.	Yellow Team –
-	* Community Development & Support
-        * Business Modeling
+       * Community Development & Support
+       *  Business Modeling 
+
 
 **7.	High level Project Plan**
 •	Q&A Session – Vinod & Sumod
